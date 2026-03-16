@@ -1,0 +1,8 @@
+streamlit
+pandas
+numpy
+plotly
+sqlalchemy
+pymysql
+google-api-python-client
+scikit-learn
